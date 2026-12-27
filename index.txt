@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enoch Lawrence — Cybersecurity Engineer</title>
+<style>
+  :root{
+    --bg:#06080c; --bg2:#0a0f16; --surface:#0e141c; --surface2:#121a24;
+    --border:#1e2a38; --border2:#263a4e;
+    --text:#d6e4f0; --muted:#7d8ea0; --dim:#56687a;
+    --accent:#00ff9c; --accent-dim:#0b3d2e; --accent-glow:rgba(0,255,156,.35);
+    --cyan:#2bd9ff;
+    --mono:"SF Mono",ui-monospace,"Cascadia Code","JetBrains Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.65;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;z-index:-2;
+    background:
+      radial-gradient(900px 500px at 75% -10%, rgba(0,255,156,.08), transparent 60%),
+      radial-gradient(700px 500px at 10% 10%, rgba(43,217,255,.06), transparent 55%),
+      var(--bg)}
+  body::after{content:"";position:fixed;inset:0;z-index:-1;opacity:.35;
+    background-image:linear-gradient(var(--border) 1px,transparent 1px),
+      linear-gradient(90deg,var(--border) 1px,transparent 1px);
+    background-size:44px 44px;
+    -webkit-mask-image:radial-gradient(circle at 50% 0%,#000,transparent 75%);
+    mask-image:radial-gradient(circle at 50% 0%,#000,transparent 75%)}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+  .mono{font-family:var(--mono)}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);
+    background:rgba(6,8,12,.72);border-bottom:1px solid var(--border)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+  nav .logo{font-family:var(--mono);font-weight:700;color:var(--accent);font-size:1rem}
+  nav .logo span{color:var(--dim)}
+  nav .navlinks{display:flex;gap:22px}
+  nav .navlinks a{color:var(--muted);font-size:.9rem;font-weight:500}
+  nav .navlinks a:hover{color:var(--accent);text-decoration:none}
+  @media(max-width:620px){nav .navlinks{display:none}}
+
+  /* hero */
+  header{padding:90px 0 70px}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);
+    font-size:.78rem;color:var(--accent);background:var(--accent-dim);
+    border:1px solid #124e39;padding:5px 12px;border-radius:20px}
+  .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);
+    box-shadow:0 0 8px var(--accent);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  header h1{font-size:3.1rem;font-weight:800;letter-spacing:-.03em;margin-top:22px;line-height:1.05}
+  header h1 .accent{color:var(--accent);text-shadow:0 0 24px var(--accent-glow)}
+  header .role{font-family:var(--mono);color:var(--cyan);font-size:1.12rem;margin-top:12px}
+  header .role::before{content:"> ";color:var(--dim)}
+  header p.intro{color:var(--muted);margin-top:22px;max-width:680px;font-size:1.1rem}
+  .cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{font-family:var(--mono);font-size:.9rem;font-weight:600;padding:11px 20px;border-radius:8px;
+    border:1px solid var(--border2);background:var(--surface);color:var(--text);transition:.15s}
+  .btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;
+    box-shadow:0 0 18px rgba(0,255,156,.12)}
+  .btn.primary{background:var(--accent);color:#04120c;border-color:var(--accent)}
+  .btn.primary:hover{box-shadow:0 0 22px var(--accent-glow);color:#04120c}
+  @media(max-width:560px){header h1{font-size:2.2rem}header{padding:56px 0 48px}}
+
+  /* sections */
+  section{padding:64px 0;border-top:1px solid var(--border)}
+  .label{font-family:var(--mono);color:var(--accent);font-size:.82rem;letter-spacing:.08em;
+    text-transform:uppercase}
+  .label::before{content:"// "}
+  h2{font-size:1.9rem;font-weight:800;letter-spacing:-.02em;margin:10px 0 6px}
+  .sub{color:var(--muted);margin-bottom:34px;max-width:660px}
+
+  /* about */
+  .about p{color:var(--muted);max-width:760px;margin-bottom:14px;font-size:1.05rem}
+  .about strong{color:var(--text)}
+
+  /* roles */
+  .roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .role-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px;transition:.18s}
+  .role-card:hover{border-color:var(--border2);box-shadow:0 10px 36px rgba(0,0,0,.4)}
+  .role-card .rtag{font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase}
+  .role-card.primary{border-color:#124e39;background:linear-gradient(180deg,rgba(0,255,156,.05),var(--surface))}
+  .role-card.primary .rtag{color:var(--accent)}
+  .role-card .rtag.sec{color:var(--cyan)}
+  .role-card h3{font-size:1.1rem;margin:8px 0 8px;font-weight:700}
+  .role-card p{color:var(--muted);font-size:.9rem}
+
+  /* skills */
+  .skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .skillbox{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px}
+  .skillbox h3{font-family:var(--mono);font-size:.95rem;color:var(--cyan);margin-bottom:14px;
+    display:flex;align-items:center;gap:8px}
+  .skillbox ul{list-style:none}
+  .skillbox li{color:var(--muted);font-size:.9rem;padding:4px 0 4px 18px;position:relative}
+  .skillbox li::before{content:"▹";position:absolute;left:0;color:var(--accent)}
+
+  /* tools */
+  .tools{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+  .chip{font-family:var(--mono);font-size:.8rem;color:var(--muted);background:var(--surface);
+    border:1px solid var(--border);border-radius:7px;padding:6px 11px;transition:.15s}
+  .chip:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* projects */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px;
+    display:flex;flex-direction:column;position:relative;overflow:hidden;transition:.18s}
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;
+    background:linear-gradient(90deg,var(--accent),var(--cyan));transform:scaleX(0);
+    transform-origin:left;transition:transform .25s}
+  .card:hover{border-color:var(--border2);transform:translateY(-3px);
+    box-shadow:0 10px 40px rgba(0,0,0,.4)}
+  .card:hover::before{transform:scaleX(1)}
+  .card .tag{font-family:var(--mono);font-size:.73rem;color:var(--accent);font-weight:600;
+    text-transform:uppercase;letter-spacing:.05em}
+  .card h3{font-size:1.12rem;margin:10px 0;font-weight:700}
+  .card p{color:var(--muted);font-size:.92rem;flex:1}
+  .card .go{margin-top:18px;font-family:var(--mono);font-size:.84rem;font-weight:600;color:var(--accent)}
+  .card .wip{margin-top:18px;font-family:var(--mono);font-size:.78rem;color:var(--cyan)}
+
+  /* contact */
+  .contact{text-align:center}
+  .contact .sub{margin:0 auto 30px}
+  .contactlinks{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+  .clink{display:flex;align-items:center;gap:10px;background:var(--surface);
+    border:1px solid var(--border);border-radius:10px;padding:14px 22px;
+    font-family:var(--mono);font-size:.9rem;color:var(--text);transition:.15s}
+  .clink:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;
+    box-shadow:0 0 18px rgba(0,255,156,.12)}
+  .clink .k{color:var(--dim)}
+
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;
+    color:var(--dim);font-family:var(--mono);font-size:.82rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">EL<span>::sec</span></div>
+    <div class="navlinks">
+      <a href="#about">about</a>
+      <a href="#roles">roles</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">contact</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <span class="badge"><span class="dot"></span>Available for remote roles</span>
+    <h1>Enoch Lawrence<br><span class="accent">Cybersecurity Engineer</span></h1>
+    <div class="role mono">offensive + defensive · application security · secure backend</div>
+    <p class="intro">I work both sides of security: hardening and defending Linux servers, attacking them in isolated labs, and auditing application code before it ships. I keep evidence for every step and turn findings into clear reports and developer-ready tickets.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View work</a>
+      <a class="btn" href="Enoch-Lawrence-CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a class="btn" href="https://github.com/officialtemzs" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://hackmd.io/@Officialtemzs" target="_blank" rel="noopener">HackMD</a>
+      <a class="btn" href="mailto:officialtemzs8@gmail.com">Email</a>
+    </div>
+
+    <style>
+      .flow{margin-top:40px;border:1px solid var(--border);border-radius:14px;
+        background:linear-gradient(180deg,var(--surface),var(--bg2));padding:20px 18px;overflow:hidden}
+      .flow svg{width:100%;height:auto;display:block}
+      .flow .wire{stroke:var(--border2);stroke-width:2;fill:none;stroke-dasharray:5 9;
+        animation:flowdash 1s linear infinite}
+      @keyframes flowdash{to{stroke-dashoffset:-28}}
+      .flow .node{fill:var(--surface2);stroke:var(--border2);stroke-width:1.5}
+      .flow .shield{fill:rgba(0,255,156,.08);stroke:var(--accent);stroke-width:2}
+      .flow .ring{fill:none;stroke:var(--accent);stroke-width:1.5;transform-origin:300px 70px;
+        animation:flowring 2.6s ease-out infinite}
+      @keyframes flowring{0%{opacity:.7;transform:scale(.45)}100%{opacity:0;transform:scale(1.7)}}
+      .flow .lbl{fill:var(--muted);font-family:var(--mono);font-size:12px;text-anchor:middle}
+      .flow .pkt{animation:flowmove 2.4s linear infinite}
+      .flow .pkt.b{animation-delay:1.2s}
+      @keyframes flowmove{0%{transform:translateX(0);opacity:0}
+        10%{opacity:1}90%{opacity:1}100%{transform:translateX(180px);opacity:0}}
+      .flow .scan{stroke:var(--accent);stroke-width:1;opacity:.22;animation:flowscan 5s ease-in-out infinite}
+      @keyframes flowscan{0%{transform:translateX(0)}50%{transform:translateX(560px)}100%{transform:translateX(0)}}
+      @media(prefers-reduced-motion:reduce){.flow *{animation:none!important}}
+    </style>
+    <div class="flow">
+      <svg viewBox="0 0 600 150" role="img" aria-label="Security flow: inbound traffic, defense, secured server">
+        <line class="scan" x1="20" y1="18" x2="20" y2="122"></line>
+        <line class="wire" x1="92" y1="70" x2="268" y2="70"></line>
+        <line class="wire" x1="332" y1="70" x2="508" y2="70"></line>
+        <circle class="pkt" cx="100" cy="70" r="5" fill="#2bd9ff"></circle>
+        <circle class="pkt b" cx="340" cy="70" r="5" fill="#00ff9c"></circle>
+        <circle class="ring" cx="300" cy="70" r="30"></circle>
+        <circle class="node" cx="60" cy="70" r="26"></circle>
+        <path class="shield" d="M300 44 l24 10 v16 c0 16 -11 26 -24 30 c-13 -4 -24 -14 -24 -30 v-16 z"></path>
+        <rect class="node" x="516" y="48" width="48" height="44" rx="6"></rect>
+        <text class="lbl" x="60" y="118">inbound</text>
+        <text class="lbl" x="300" y="118">defense</text>
+        <text class="lbl" x="540" y="118">secured</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="label">whoami</div>
+    <h2>About</h2>
+    <p>I'm a cybersecurity engineer and backend developer with strong security fundamentals and hands-on experience on both sides of security. I build and test in my own lab, hardening Linux servers, attacking deliberately vulnerable ones, and auditing real application code before release.</p>
+    <p>My foundation runs deep. I understand how systems and networks work from the ground up, not just which tool to run. Researching the latest threats and defences, then turning them to my advantage, and adapting quickly, is one of my strongest areas.</p>
+    <p>Recently I migrated a live e-commerce platform off managed cloud onto a self-managed Linux server and hardened it end to end, cutting hosting cost by <strong>over $1,400 a year</strong> with no downtime, and mapping controls to <strong>NIST CSF 2.0</strong> and <strong>CIS Controls v8</strong>.</p>
+    <p>Alongside security I build secure backends, lead and coordinate teams, and bring an analytical background in forex, crypto and stock-market analysis plus two years of customer care, so I explain technical risk in plain language. I'm not new to cybersecurity, so I adjust across roles as the work needs.</p>
+  </div>
+</section>
+
+<section id="roles">
+  <div class="wrap">
+    <div class="label">where i fit</div>
+    <h2>Roles</h2>
+    <p class="sub">My core role is security engineering. These are the other roles I work in and can step into.</p>
+    <div class="roles">
+      <div class="role-card primary">
+        <div class="rtag">core role</div>
+        <h3>Security Engineer</h3>
+
+        <p>Harden and defend production systems, build and test controls, and run offensive labs to prove they hold. Currently building an automated threat-response system.</p>
+      </div>
+      <div class="role-card">
+        <div class="rtag sec">other role</div>
+        <h3>Application Security (AppSec)</h3>
+        <p>Secure code review, SAST, dependency and smart-contract analysis, and developer-ready tickets. Delivered two full code audits.</p>
+      </div>
+      <div class="role-card">
+        <div class="rtag sec">other role</div>
+        <h3>Penetration Tester</h3>
+        <p>Reconnaissance, exploitation, privilege escalation and password cracking in isolated labs, with severity-rated findings and fixes.</p>
+      </div>
+      <div class="role-card">
+        <div class="rtag sec">other role</div>
+        <h3>Security Analyst / SOC</h3>
+        <p>Traffic and log analysis, packet forensics with Wireshark and tcpdump, and spotting normal versus suspicious activity.</p>
+      </div>
+      <div class="role-card">
+        <div class="rtag sec">other role</div>
+        <h3>DevSecOps</h3>
+        <p>Secure configuration, secrets scanning across git history, dependency checks and CI supply-chain review built into the pipeline.</p>
+      </div>
+      <div class="role-card">
+        <div class="rtag sec">other role</div>
+        <h3>Secure Backend Developer</h3>
+        <p>Build and maintain server-side apps and APIs with security designed in from the start, in Rust and Node.</p>
+      </div>
+      <div class="role-card">
+        <div class="rtag sec">other role</div>
+        <h3>Security Researcher</h3>
+        <p>Dig into how attacks and defences actually work, test them in the lab, and write them up clearly. Research is one of my strongest areas.</p>
+      </div>
+      <div class="role-card">
+        <div class="rtag sec">other role</div>
+        <h3>Incident Response</h3>
+        <p>Detect intrusions, read traffic and logs to trace what happened, and respond, the focus of the threat-response system I'm building.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="label">capabilities</div>
+    <h2>Skills</h2>
+    <p class="sub">The areas I work in day to day.</p>
+    <div class="skillgrid">
+      <div class="skillbox">
+        <h3>[ defensive &amp; infrastructure ]</h3>
+        <ul>
+          <li>Linux server hardening (Ubuntu)</li>
+          <li>Key-only SSH &amp; account hygiene</li>
+          <li>UFW firewall design (default deny)</li>
+          <li>AppArmor &amp; Nginx hardening</li>
+          <li>Reverse proxy &amp; origin protection</li>
+          <li>Zero-trust access &amp; MFA gateways</li>
+          <li>Secrets rotation, backup &amp; restore testing</li>
+        </ul>
+      </div>
+      <div class="skillbox">
+        <h3>[ offensive &amp; pentest ]</h3>
+        <ul>
+          <li>Reconnaissance &amp; enumeration</li>
+          <li>Port &amp; service scanning (Nmap / NSE)</li>
+          <li>Exploitation &amp; privilege escalation</li>
+          <li>Metasploit &amp; payload analysis</li>
+          <li>Password cracking (John the Ripper)</li>
+          <li>Web testing (Burp Suite)</li>
+          <li>Vulnerability assessment</li>
+        </ul>
+      </div>
+      <div class="skillbox">
+        <h3>[ application &amp; code security ]</h3>
+        <ul>
+          <li>Secure code review</li>
+          <li>Static analysis / SAST (Semgrep)</li>
+          <li>Secrets scanning across git history</li>
+          <li>Dependency &amp; reachability analysis</li>
+          <li>Smart-contract static analysis (Slither)</li>
+          <li>Secure backend development</li>
+        </ul>
+      </div>
+      <div class="skillbox">
+        <h3>[ audit, reporting &amp; leadership ]</h3>
+        <ul>
+          <li>Lynis &amp; CIS benchmark reviews</li>
+          <li>Risk triage (fix / accept / investigate)</li>
+          <li>Findings with severity &amp; priority</li>
+          <li>SHA-256 evidence handling</li>
+          <li>GitHub issue tickets for developers</li>
+          <li>NIST CSF 2.0 · CIS Controls v8</li>
+          <li>Team coordination &amp; plain-language risk</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top:30px">
+      <div class="label" style="margin-bottom:12px">toolkit</div>
+      <div class="tools">
+        <span class="chip">Kali Linux</span><span class="chip">Nmap</span><span class="chip">Zenmap</span>
+        <span class="chip">Metasploit</span><span class="chip">Burp Suite</span><span class="chip">Searchsploit</span>
+        <span class="chip">John the Ripper</span><span class="chip">Wireshark</span><span class="chip">tcpdump</span>
+        <span class="chip">UFW</span><span class="chip">AppArmor</span><span class="chip">Lynis</span>
+        <span class="chip">CIS Benchmarks</span><span class="chip">Semgrep</span><span class="chip">gitleaks</span>
+        <span class="chip">cargo audit</span><span class="chip">npm / pnpm audit</span><span class="chip">Slither</span>
+        <span class="chip">solc-select</span><span class="chip">Ubuntu Server</span><span class="chip">Nginx</span>
+        <span class="chip">Docker</span><span class="chip">VirtualBox</span><span class="chip">Git / GitHub</span>
+        <span class="chip">GitHub CLI</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span>
+        <span class="chip" style="color:var(--dim)">+ others</span>
+      </div>
+      <p style="color:var(--dim);font-size:.85rem;margin-top:12px">And others I pick up as the work needs them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="label">evidence</div>
+    <h2>Projects &amp; Write-ups</h2>
+    <p class="sub">Real hardening work, security audits and hands-on labs, documented in full.</p>
+    <div class="cards">
+
+      <a class="card" href="https://github.com/officialtemzs/security-hardening-case-study" target="_blank" rel="noopener">
+        <span class="tag">case study</span>
+        <h3>Production Server Hardening &amp; Migration</h3>
+        <p>Migrated a live marketplace off managed cloud to a self-managed Linux server and hardened it across network, host, identity, secrets and recovery, with a tested backup restore. Mapped to NIST CSF 2.0 and CIS Controls v8.</p>
+        <span class="go">read on github →</span>
+      </a>
+
+      <a class="card" href="https://github.com/officialtemzs/trading-bot-audit-case-study" target="_blank" rel="noopener">
+        <span class="tag">security audit</span>
+        <h3>Trading-Bot Platform Audit</h3>
+        <p>Static security audit of a platform that stores broker credentials and can place trades (mobile app, API and worker engine). Reviewed against its own security spec with manual code review, Semgrep, gitleaks and dependency analysis. No critical or high issues; the medium items were pre-production hardening. Confirmed strong controls (Argon2id, rotated tokens with reuse detection, object-level authorization, AES-256-GCM) and delivered a severity-rated report.</p>
+        <span class="go">read case study →</span>
+      </a>
+
+      <a class="card" href="https://github.com/officialtemzs/escrow-marketplace-audit-case-study" target="_blank" rel="noopener">
+        <span class="tag">security audit</span>
+        <h3>Escrow Marketplace Audit</h3>
+        <p>Led a static audit across three codebases of an escrow-based marketplace: a Rust (axum, sqlx, PostgreSQL) backend, a React frontend and Solidity escrow contracts. Used gitleaks, cargo audit with reachability, Semgrep and Slither, plus line-by-line contract review. No outsider funds-draining bug; the main theme was reducing single-key power over funds before going live. Delivered per-team reports and developer tickets.</p>
+        <span class="go">read case study →</span>
+      </a>
+
+      <div class="card">
+        <span class="tag">personal project · in progress</span>
+        <h3>Automated Threat-Response System</h3>
+        <p>Building a defensive system that detects attacks on a server and responds to them automatically, turning an intrusion attempt back on the attacker. A self-driven project in active development.</p>
+        <span class="wip">◳ in progress</span>
+      </div>
+
+      <a class="card" href="https://hackmd.io/@Officialtemzs/rJm6VErife" target="_blank" rel="noopener">
+        <span class="tag">penetration test</span>
+        <h3>Metasploitable 2 Assessment</h3>
+        <p>Full lab pen test: reconnaissance, vulnerability assessment, exploitation and privilege escalation, rooted several ways, with severity-rated findings and mapped remediation.</p>
+        <span class="go">read write-up →</span>
+      </a>
+
+      <a class="card" href="https://hackmd.io/@Officialtemzs/SkeF9t9HKGg" target="_blank" rel="noopener">
+        <span class="tag">network forensics</span>
+        <h3>Wireshark PCAP Investigation</h3>
+        <p>Analysed a packet capture to identify the host, services and protocols, confirmed normal versus suspicious traffic, and reviewed five major security incidents.</p>
+        <span class="go">read write-up →</span>
+      </a>
+
+      <a class="card" href="https://hackmd.io/@Officialtemzs/Bk9YF9rtMe" target="_blank" rel="noopener">
+        <span class="tag">offensive + defensive</span>
+        <h3>Metasploit Payload &amp; Post-Exploitation</h3>
+        <p>Built and delivered a reverse-TCP payload in an isolated lab, then documented the detection points and controls a defender would use against each step.</p>
+        <span class="go">read write-up →</span>
+      </a>
+
+      <a class="card" href="https://hackmd.io/@Officialtemzs/rJT7Tt25ze" target="_blank" rel="noopener">
+        <span class="tag">hands-on lab</span>
+        <h3>SSH: Password &amp; Key-Based Login</h3>
+        <p>Configured SSH password and key authentication against a legacy host, worked through real compatibility errors, and drew out the hardening lessons.</p>
+        <span class="go">read write-up →</span>
+      </a>
+
+      <a class="card" href="https://hackmd.io/@Officialtemzs/HJK7E2DIfl" target="_blank" rel="noopener">
+        <span class="tag">fundamentals</span>
+        <h3>How a Web Request Travels</h3>
+        <p>Used Wireshark to trace one web request through DNS, ARP, IP/NAT and TCP, and explained why knowing normal traffic is the baseline for detection.</p>
+        <span class="go">read write-up →</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="label">get in touch</div>
+    <h2>Contact</h2>
+    <p class="sub">Open to remote cybersecurity engineer roles, and the roles above. The fastest ways to reach me:</p>
+    <div class="contactlinks">
+      <a class="clink" href="mailto:officialtemzs8@gmail.com"><span class="k">email:</span> officialtemzs8@gmail.com</a>
+      <a class="clink" href="tel:+2349130269405"><span class="k">phone:</span> +234 913 026 9405</a>
+      <a class="clink" href="https://github.com/officialtemzs" target="_blank" rel="noopener"><span class="k">github:</span> officialtemzs</a>
+      <a class="clink" href="Enoch-Lawrence-CV.pdf" target="_blank" rel="noopener"><span class="k">cv:</span> download PDF</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>$ Enoch Lawrence — Cybersecurity Engineer — built &amp; deployed 2026</p>
+  </div>
+</footer>
+</body>
+</html>
