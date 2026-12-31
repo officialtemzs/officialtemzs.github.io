@@ -1,1056 +1,149 @@
-%PDF-1.3
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/PageMode /UseNone
-/Pages 2 0 R
-/Type /Catalog
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Count 2
-/Kids [ 3 0 R 13 0 R ]
-/Type /Pages
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ]
-/Contents 18 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Parent 2 0 R
-/Resources <<
-/Font 10 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (mailto\072cybertemzs\100gmail\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 129.517 748.6447 223.5274 759.2047 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (mailto:cybertemzs@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 130.6352 751.3298 224.6456 761.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057officialtemzs\056github\056io)
->>
-/Border [ 0 0 0 ]
-/Rect [ 91.36018 736.6447 175.4794 747.2047 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://officialtemzs.github.io)
+>> /Border [ 0 0 0 ] /Rect [ 97.3712 739.3298 181.4904 749.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057officialtemzs)
->>
-/Border [ 0 0 0 ]
-/Rect [ 219.9898 736.6447 313.8858 747.2047 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/officialtemzs)
+>> /Border [ 0 0 0 ] /Rect [ 221.108 739.3298 315.004 749.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057hackmd\056io\057\100Officialtemzs)
->>
-/Border [ 0 0 0 ]
-/Rect [ 368.657 736.6447 470.4994 747.2047 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://hackmd.io/@Officialtemzs)
+>> /Border [ 0 0 0 ] /Rect [ 364.8824 739.3298 466.7248 749.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057hackmd\056io\057\100Officialtemzs)
->>
-/Border [ 0 0 0 ]
-/Rect [ 359.298 100.6047 463.455 111.4047 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://hackmd.io/@Officialtemzs)
+>> /Border [ 0 0 0 ] /Rect [ 365.309 77.18976 469.466 87.98976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
-/Length 11798
->>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-BT /F1 7 Tf 8.4 TL ET
-.333333 .333333 .333333 rg
-BT 1 0 0 1 548.8639 28.34646 Tm (1) Tj T* ET
-Q
-q
-1 0 0 1 54.18898 773.2047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 20 Tf 23 TL (Enoch Lawrence) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 759.2047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Cybersecurity Engineer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 747.2047 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12 TL /F1 8.8 Tf .333333 .333333 .333333 rg (Kaduna, Nigeria  ) Tj (\267) Tj (  ) Tj (cybertemzs@gmail.com) Tj (  ) Tj (\267) Tj (  +234 913 026 9405) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 735.2047 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12 TL /F1 8.8 Tf .333333 .333333 .333333 rg (Portfolio: ) Tj .121569 .372549 .658824 rg (officialtemzs.github.io) Tj .333333 .333333 .333333 rg (  ) Tj (\267) Tj (  GitHub: ) Tj .121569 .372549 .658824 rg (github.com/officialtemzs) Tj .333333 .333333 .333333 rg (  ) Tj (\267) Tj (  Write-ups: ) Tj .121569 .372549 .658824 rg (hackmd.io/@Officialtemzs) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 713.2047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Professional Summary) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 711.4047 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 486.8976 0 l S
-Q
-Q
-q
-1 0 0 1 54.18898 649.4047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 49 Tm /F1 9 Tf 11.6 TL (Cybersecurity engineer and backend developer with strong security fundamentals and hands-on experience on both sides) Tj T* (of security: hardening Linux servers, attacking them in isolated labs, and auditing application code before release. Builds) Tj T* (and tests in a personal lab, keeps evidence for every step, and turns findings into clear reports and developer-ready) Tj T* (tickets. Coordinates and leads teams, and brings an analytical background in forex, crypto and stock market analysis plus) Tj T* (two years of customer care, so explains technical risk in plain language.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 627.4047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Key Skills) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 625.6047 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 486.8976 0 l S
-Q
-Q
-q
-1 0 0 1 54.18898 598.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 598.4047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Security fundamentals:) Tj /F1 9 Tf ( threat modelling, defence in depth, least privilege, authentication and access control,) Tj T* (encryption, secure configuration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 575.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 575.2047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Linux server hardening:) Tj /F1 9 Tf ( Ubuntu Server, key-only SSH, account and update hygiene, AppArmor, service minimisation,) Tj T* (Nginx hardening) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 552.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 552.0047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Network security:) Tj /F1 9 Tf ( UFW host firewall design \(default deny, source-restricted rules, IPv4 and IPv6\), network isolation,) Tj T* (packet capture and traffic analysis) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 528.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 528.8047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Penetration testing:) Tj /F1 9 Tf ( reconnaissance, port and service scanning, exploitation, privilege escalation, password cracking,) Tj T* (remediation advice) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 517.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 517.2047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Security auditing:) Tj /F1 9 Tf ( Lynis and CIS benchmark reviews, risk triage \(fix, accept, investigate\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 494.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 494.0047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Application security:) Tj /F1 9 Tf ( secure code review, static analysis \(SAST\), secrets scanning across git history, dependency) Tj T* (vulnerability checks with reachability analysis, smart contract static analysis) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 470.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 470.8047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Backend development:) Tj /F1 9 Tf ( building and maintaining server-side applications and APIs with security designed in from the) Tj T* (start) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 447.6047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 447.6047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Reporting:) Tj /F1 9 Tf ( written findings with severity and priority, evidence handling with SHA-256 hashes, GitHub issue tickets for) Tj T* (developers) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 424.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 424.4047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Leadership:) Tj /F1 9 Tf ( coordinating and leading teams, assigning work, keeping people aligned and following tasks through to) Tj T* (delivery) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 401.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 401.2047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Market analysis:) Tj /F1 9 Tf ( technical and fundamental analysis across forex, crypto and stock markets; whitepaper review,) Tj T* (tokenomics and investment valuation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 389.6047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 389.6047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Ways of working:) Tj /F1 9 Tf ( scope sheets and rules of engagement, snapshot-based rollback, documented test windows) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 367.6047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Projects) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 365.8047 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 486.8976 0 l S
-Q
-Q
-q
-1 0 0 1 54.18898 349.8047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf .121569 .227451 .372549 rg (Secure Server Capstone: harden, attack and defend an Ubuntu server ) Tj /F1 9.4 Tf .333333 .333333 .333333 rg (\267 Personal lab) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 314.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 26.8 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 314.0047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 25.8 Tm /F1 9 Tf 11.6 TL (Built an isolated VirtualBox lab \(internal network, no internet path\) with a Kali attacker VM, an Ubuntu Server target and) Tj T* (deliberately vulnerable VMs; proved isolation before testing and wrote a scope sheet with allowed and prohibited) Tj T* (actions.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 290.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 290.8047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Configured and hardened the server: key-only SSH \(ed25519 with passphrase\), root and password login disabled, SSH) Tj T* (limited to named users, full updates, unused services removed.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 267.6047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 267.6047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Built a UFW default-deny firewall that allows SSH only from the tester host and web traffic on port 80, with logging on) Tj T* (and IPv6 checked.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 244.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 244.4047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Confirmed AppArmor enforcement and hardened Nginx \(version hidden, security headers added, default content) Tj T* (removed\); re-tested everything after reboot.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 232.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 232.8047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL (Ran a Lynis audit \(baseline 61/100\) and triaged findings into fix, accept with a reason, or investigate.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 209.6047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 209.6047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Attacked the hardened server from Kali with Nmap and other tools, captured the traffic, and matched it to server logs by) Tj T* (source port, keeping every PCAP and log with SHA-256 hashes.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 198.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 198.0047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL (Patched every vulnerability found and tightened the firewall, re-testing until no exploitable weakness remained.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 186.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 186.4047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL (Wrote a full report covering the setup, attacks, findings and fixes.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 170.4047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf .121569 .227451 .372549 rg (Penetration test of Metasploitable 2 ) Tj /F1 9.4 Tf .333333 .333333 .333333 rg (\267 Personal lab) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 157.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 157.8047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL -0.106021 Tw (Ran a full test on an isolated host-only network: reconnaissance with Nmap and NSE, exploit research with Searchsploit.) Tj T* 0 Tw ET
-Q
-Q
-q
-1 0 0 1 54.18898 146.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 146.2047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL (Gained root five separate ways \(vsftpd, UnrealIRCd, Samba, ingreslock, distcc\) with Metasploit and manual methods.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 123.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 123.0047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL -0.01761 Tw (Escalated a low-privilege shell to root through a misconfigured SUID binary and cracked password hashes with John the) Tj T* 0 Tw (Ripper.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 111.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 111.4047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 11.6 TL /F1 9 Tf 0 0 0 rg (Wrote a full report with a fix for every finding and published it on HackMD \() Tj .121569 .372549 .658824 rg (hackmd.io/@Officialtemzs) Tj 0 0 0 rg (\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 95.40472 cm
-q
-BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf .121569 .227451 .372549 rg (Security audit of a trading-bot platform ) Tj /F1 9.4 Tf .333333 .333333 .333333 rg (\267 Static review) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 71.20472 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 71.20472 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Audited a NestJS / TypeScript monorepo with manual code review and Semgrep \(OWASP Top 10, JWT and React rule) Tj T* (sets\).) Tj T* ET
-Q
-Q
- 
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ] /Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
 
-endstream
+>> /Type /Page
+>>
 endobj
 10 0 obj
 <<
-/F1 11 0 R
-/F2 12 0 R
+/A <<
+/S /URI /Type /Action /URI (https://github.com/officialtemzs/trading-bot-audit-case-study)
+>> /Border [ 0 0 0 ] /Rect [ 72.197 698.5898 282.77 709.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://github.com/officialtemzs/escrow-marketplace-audit-case-study)
+>> /Border [ 0 0 0 ] /Rect [ 72.197 579.0898 320.264 589.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/Annots [ 10 0 R 11 0 R ] /Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 13 0 obj
 <<
-/Annots [ 14 0 R 15 0 R ]
-/Contents 16 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Parent 2 0 R
-/Resources <<
-/Font 10 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/PageMode /UseNone /Pages 15 0 R /Type /Catalog
 >>
 endobj
 14 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057officialtemzs\057trading\055bot\055audit\055case\055study)
->>
-/Border [ 0 0 0 ]
-/Rect [ 66.18598 727.4047 276.759 738.2047 ]
-/Subtype /Link
-/Type /Annot
+/Author (Enoch Lawrence) /CreationDate (D:20261231022338+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261231022338+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Enoch Lawrence CV) /Trapped /False
 >>
 endobj
 15 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057officialtemzs\057escrow\055marketplace\055audit\055case\055study)
->>
-/Border [ 0 0 0 ]
-/Rect [ 66.18598 606.0047 314.253 616.8047 ]
-/Subtype /Link
-/Type /Annot
+/Count 2 /Kids [ 9 0 R 12 0 R ] /Type /Pages
 >>
 endobj
 16 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 2496
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3671
 >>
 stream
-Gau`UgNM=2&q'FToV8^I;C%^BAY*^4P0'f=j&hbo3ICZ*OcYD:,\R1bXSquIJ@a*N[%S-$aDibn!mtP$UT,6t;&B7Yrbn;=S^6NeLE?+TROtHSFX!8[d/2M<rQ4o"U&/6)4l89m5P4kRhms2Ale20_W&#?^N[Yrj:8:*3TNOadn.!XVdd/&nT$N4s)r9b<7cP'iLSp\\2]C]$p4_sh^&DD5SM2$Qr>rfd_gXFk(*<MQS^>Eikm`Dp_@B>U&bc4"lT]hQ@8otbmV2$ml?*=!VHP'@R4$K'Ot`coL01OB_+SK@Sm)d_.o[RO?)mUM`E$]1;]ahaJ7=eaV:Ibi=2Zf5j:dre.-(^[R(tRP@8k;``EKd.,iR`^gnpPGC+ViFM#>hGSil#AZ&Qbod1NUbKfpF1CE>!sn:[)VZa=7t&s[NAE[g7MFf'(W*f>VKAl?DEOOYAt8LqCWS]*<BV@B3#<cSTGg&#JFljqel-^Qc1a='BTaE!S`J\B8&Z3k=]h/QaX5r]j+#"Lqg(A@a^^i&Ys!kcVW[=7484E(ac)(e]tf&=XWV6)DmO2Clsc8VTeld9[1(UbgH64;lc,b&jhI\EL+94:^W?]JKYY;0O*'JmYKfJ6TH0tqAt[p)\[?uuVOd3stOh;'8_3Uam9H`Ini&ITp;ci.G2>0U=2\*(oB=d]QMFog=/!4sVkH.+$_^$\&q_iA@_a,geION&oF$eh4HC/$]([`?JF)l\NYK;/p_N9cj0`q1:\Kk,GsDpE!-4mu^3`Nt5M+\c6ba2l\]i61RRg0cc$7"9\hf#&QCn1T/TRd*JR+PKe9m`X&b&?4UM*Ca>$`e"ZPA!mL2mc@qD=3B0"c)70eYeK9O"tLsM)p6"4oTm2sbA!Y9$i%LRnl/23.(ed*#!BUF:E?sD$,mDDnDOt@Y(]"Yl"SB4*,$utE%9EX"NCGr<OLJ!6?;5-b&JfK-+j4icn)FFKU@=Gf1EPfq,81kVedu]>6>W++qY=J]Z@+H_%pa/>%;tSH%qh(<B>)1b&nBEU[Bj!6TscHH\V'F=DqA+q@1:_:dgX4&[%:f->ALg^-EQ&pdMnn3qL5.jNX.o,U.8R"fD6/GC8N)pd%H"lWa]jnbb\G`\Z8/*S=/($*BJt;0@*[Y>j<hXAO&3CLNhkF2+1,J&p@Ln`ZBOZ]&U)$COktdp/pJ%OqOaQs:M;4QneI:k9\C7G1qU[BULc6C*@rs4A<4m9P>LHNE&eda8ipVp^FWq2?Xs:T8<phku_SPI51po.#pV+-$"Ajp*1'XL&>bNQ65ocYOQ.?`;a'YqgQc_fbMW+M5%5AYHhYjPHO-Pe1E:NA1m6EVN_'m^.SA;9@Fbmc0Tj`%S+Og_I=PC=Lshk6CWt"/0jl2W5EZJ0D"J0Y2jZ9$9(sSM0%2pV]&SMi)Y!m5*c@&@lOR(jNO%rPeh;NtZD7dCt+!/$0T.Pik/Ts+keB+?dBZ9n]pg"$Ej,R,@Ypc1T,@geX&0"QM6U%gP(U1u17nl(Bs7:KRQ)I[9;DN[?a`9<;1ui-4F9(qV=>mLm'8ZkK-qCS!AuWtuhPH)ZQ^>XgkkHSGo,1i=J0gsb&fcgW3oYGp12<W9)b,JLrb="Fh1APOp6\g#ASE(gc8b]aO/Ooc:2&:YD&;Htft?'?#OmCeZq3J^^N;%KOhCMl,\EOp^Hc)HH[/*HUgj+&_77b8&i>qdXG*YYH`?=h`5-Hn4MrBuM?d[uu4-LGq4*$/SlUE9-u$9e""_lJb'Q&3#fjFKnt%qZ6R&;4^59KS>FU#T%&D6*%4=,63qN'3'"bguYY_$8)M'`paUWSAI_m^@l.k?!lR=ZT9"!NRrrh:FEmjiA*Z()u>Ld7;^]JdF$BOc4S6,UnB&CXV,DXdh_99G=:QTJI'lKd(B,lVTKf,qjVd!j"ojOTh]EK6)eeN:,XT>tV/\E[<!Y&QfU-4&5<9eq^Rk7\aAWIDiRDj%WDl%Vp:gF0\!gg5<k\$#,PU=T.I`W9-tO[5LMcWe^$:pI=o._^soRHASFJk@Rk_n]Kb/>A-;V9-tXB<)(I.@6P^^\aJWY4PQn(9VK:=&q!N>Vq98bl*1%Wqd>3?\/oc'6#O<dn9Od)a'rQ:]rQ-729=pl*A>"_/c$h/J1a5r_?Klg@mrZ_k.,uTjHc3#.U`E?06KS0'&jnH*',\/I.FmAF5NKoMZU3?+BABf&XH'QlG6<rb3Ml9.eam<hZ38o%t=b)<YT1-;`^S0<UTPa-D./WNm8kl_MdHh@&sgmj;gWL/s7t?)P@iTO!$LVW!B(U;9?ECC>V[tJ8Do=(Y!X:GC+p-[HH_e/D+h=D)V.jJuZe,_^,^^!slg.(n5sHYi#D:jTUHAY]EQ[bmWJ-RRM_#1BF*bd%>@bF9t'81QJkj.rm3*01+EVa`I,G2_>'Cr%<h:F3;%!.b%snU7;rF<S"[n_2k>irQT5`FhK4]\bH;J=A;"e1r((_g(AS9(A6Uk]mSPE]th>4o`\.gOCrOZaaX?EG3^^~>
-endstream
+GauHN>C5*_&q/*0^n\1c.jB+3?g=G$PK(_UOk[PD"X5*%CPlL#d'EAsmhpX7?Xua1X7lFR80fq*R@,ieLC.-*rs.u<B[,2A/,&,gJ-@+.>-_Pg)mZLPp>P;eT<HBf'=om"^[DWeJ*c.OH:8>Ijm&W"Uc4YN`ba"7=)6@n?F-^4ZE&K&$GU$:lFq8Q(UD.nd[O!E;sXaUH9iC,`\Z0R_oZj3^q_38%;-1[o\#<AIe.X%_ER?@F;sRoaAeD.$bk"4Mo7cZO6qr4J&1QGZ5Wof12$@[Fs44);5'iBZ4GV\AjY^0p4M)uj,:fXCNK5oJBQRI\a72DB\Js(<d)*0F[#E,aEX&"Pq/OSB@l*e_VFkMF-l(WNCVGHd%mQ`3gCHGs-Xs1CG+(BUt5O=B2&-/ruDT(C_dF]59.#_YWpio`F/8"a1YI+/laCOg\ln,bGC.C:Ye$X.qt2Vd?Ek2F8dBNa's%=R;u^Ypu\0e"7:J+@#;362[>^BG]^9PEJ?D:ro]ECB3[-8-6.[-DrlkSQ]]IV9<FMs(o]9^Z?`]]F1pD9[34]+)s^G2_=_/ZDWBJ)Y;5kIRLLX^hK1Lkira*\[J"i)m>^D=qsMlWY/)^h-iogJP6ASH'6u7R]Os?bf`GIkpcB8#,#pY;h&lifZ!(]h<^3oAZC%gaApJ.HEs_h"B.@EN%M).j0nrI3AWmItZ[T)"#.$&Rh6;p%YqSj'lS[R/%3:@#_TmkZME>(j\(G>[EGMg2\mQ2VAhmlEW0CKuZ]m-,#4-jVZ*\T`cgt+*gqm&B;R'U;YuFm\/Q0EEkZ.NE]7%=BA/b>$=CJ;)eN(MbN:SmWn$3lUEl5gI[S5l$CA8qD(9iVM>IT=3$sUk*`YN5"X&oLO)J4'O[Bi\4maUHlBu/g]ZP'3@dpqj3dT?N?o39'=fUN\(?(Q)1h>/+\`:gWa&=XrCXgE[UB_QW$].T$62TI0.+_+Mo;]A6f_O,i08Ak#*J;K7p>AVp%,V&<%)SV9B(0tMdGr=\=UTHpUk)=%hDTJ?[!1^>p_,h)W:ZoYUS@%;Lmq(QmZ"<MGRAP<Z@N:DSPCFtk8$be#p5[_a^bZ0I=$,$MA?r9'Qp!.uT]?6Y\Yt[]i,Vt-OTXpnT??$"c<AI)*MaN]d]t_c-VY1h?#[X.`BDurMqfXb$;4l3Y2ucZ`<md*$Y3j]X0csD(e*@UA7,W08@s$>@4@(-gt)//0Bf"(>SYsUr4FgUE62epD](YQn2?7`m.L_Th\S^n$T<5'&_h+fUa^nBrio*M,-e8&[)c`2"&$'Q&1gXBcgu4k<k@U5aJO+HXCWa1dVo`g<tP:8Z[k7FO+J#igbO+*_I!J&9A_Qpj:SgbIqOU)YV)af)kNo4@3\hk]*8QpH')9XO_os9$69HB0hS!qW3kb4'k#inQa]>;55m:NIbeR<C"(ZV!k<tJVs7t^S%5B*G(i5'l=OeBh#i*c4Yc^`K?&RnM'0/hBjL+R.^l`MEbAVq_a,GO7^^Up,Tj;86p/X4btsBsdZuUlP7&&6-*=oC`W5q6P"+/L#$k>7Mcc;C'=Y;V#LpSc(VU1)KAM/][k'_Y3qQ&b6Jb_7o*FW>D'j\_nG^lV9huNN<9aM.XV;^BZE)W6DNnjgs&.]6Foe@^61)/B^_Q(pqXsHi%;3Qp_X5,MD&YSq7*f)Ni(f<2X&(?>YWrF-LJ?>$YPJ"lMUESjC\2@ahuZ9J;!9S_Ysb=+dT\2h3P&n6TUl`V[mc_lbni,]01LeSDN&M:;/`5*\klO_+aD?0qT0uZE(>8F1^QqDUmAi,Sb2@LbX%61,9JM99m::27SNL=?)0jF=4]5H-eb-+:PA>_:F4$RjPoE2peFtYaoM5B%1H[Hm2fe.ZPR*76YW<4nS$Xd./WSUIGX):-:Fh7gK_rI/Vs\o^Khu102XB(>2Vc7IG*U5$N%A+AaGjU9L&8LjVt'#4LO*:7XN6e0Ks?%CE#Ao0#+s=m4#'k+I&tKRX))q0gqb^iL&nsU(?'lDPS/<3bj0=r8[TULtO!2-D<W@CGP*'9HgEeYRXD0]cJ*djaJmC0ubet8%6PVE,hU?k)VcfW`ci(HQ%X0#Z-Q!L,.H@M0@*=l1?D@.Si>7WR#X3EiIJdD;;JQJ9E[-W+)#GX'-`n.VYc0*o"N4Ip-[C#*6asbPaa,nYB74nd_F,-u@%4=ke*j$Hu-Ljp/=dU_Pm;]r7`\L0#,2?*.]!.G8n`A;B"3ZoDIS)baikDUdAUO(R29I-X07$Hf9V_aMRSL7B&d'_6;L4X%*GR$s[6n]uGt&nTBSX#,_WJ4\igB;)&OD@p3Y!gdH&g?bMd_._O`cjL2S+)83%hZh*6iBO-S$jP23g/!$1;#)U)dl0q.)hM@679JS?MS&&:HmaAmb,R(5:J3DJ_qbP7[pLA5[IIo'5POQHQP8"u`0"&fW8uK$9m*/mPT?L>8qSP"MPJLDg!WNc5AW<MoO]b>c/JH5FDdT'-'j=]?",f#`'g>Zk5:"a[c$C3F[sJ@l[s(SBKCPj%<PaMR/[fsRrb'(^\1*gZd5RCV$d:q+()T2oLkOE$!iBKAiedGWC0_&I(En>,_706`tshUY15*][$;\0$/Xc;mQA21b+^5kfr*U;<Q;=<@\H1B^uWafNQHgakrl=i3$,eq;\(F;D1fH*)@Ui&r@$49o$BQPLe_XaE#s7N:P4:P73%=W_9=,n)FU01n1s[U=t)+<<71nBeV]ShBuiY];[@*:<3E'mDT+@FgR&_q^#<'/Bj/Z+pf(c-Oa\aA(m6eu_u#rX$r6/BQGI(%:hH!Ak=QocN.e]1Vm?]=5!"\pJo_/kCsGllgE`e^[--FQ/8D-n);o&&Btrss#*5i6&XlIi;[Ic!&DrOc0Kh/!/VAO%^bnP^,nQiZ!$an7\%!OP?5gQGd#0fVN^Umi8C[;cnI7P>pce+H^2gMIX0?`h&A<Pk"/>J4Gpi;=a_]rrBPCaj\3RXl_n&(3bMd13]sbnN"_(P]pdX`3.e/M*3Bmn(YVX,8_4.+T#Q&isR&%4d_-=dB%Th0d/\%M%*0+e@F*h:&VSa4%mD'9M)a$#Hc[>idUg"(6fmU@UGBM?mnTE)tLS)H.W/aKHi5ef+pFDJrh_!A%Mkig*Zp_7^R\51CRU0f'\_lpF1HG;u\sMm30E&P_SfH;Tq-aoM&60\g^28cuL[Sf2Q9Y7pO`K\m.D*rlX2NRhZJt(cQ0SPo3Z+8_j&>4;e=UO[^WG[s+S^L4+nkGB0FgjJqe_6]KD3(GWa,An0D`MDU]UAL.NnS(O]O+nebL]fh8Co6p.*SNoTHPs_cJ`QG(($hS&T$u5M>u?X\n7<,^"%63f^!uZTI&jXKm1_!;.DI8M&Wq[h%>=4eT!^o+1Le0&1.Df2:PqBj*q!STi)f^q_@F@[_"64>p.%[m-WZ3#oNeh#-01^phT^GtVk7EuJrKL;XaI,A(Y2F;qu-.#$o`Dt!5b3F=F!]r>09]2UdB6lI"5eSNdSEENK$$u'N0CnbB[s&VE\6gD_1anTD_ff"(kE.7:p7;7QDU"Z"omn6NQ-t8I^[urd4>>#VeUX/l4:Hu+<bdd@m[<n#c>%<LEFro@E<RS8"`,"7@SdW4Z6mkb$GmQSD%FMW'IDT:Z8@X"ubfb_L9\oQq=%VD#l73XL1hF9"K(oTc^\i`rrd2D(Cj't"qB=#Jec,Y'#i%*~>endstream
 endobj
 17 0 obj
 <<
-/Author (Enoch Lawrence)
-/CreationDate (D\07220261227203722\05300\04700\047)
-/Creator (\050unspecified\051)
-/Keywords ()
-/ModDate (D\07220261227203722\05300\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (\050unspecified\051)
-/Title (Enoch Lawrence CV)
-/Trapped /False
->>
-endobj
-18 0 obj
-<<
-/Length 12119
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2615
 >>
 stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-BT /F1 7 Tf 8.4 TL ET
-.333333 .333333 .333333 rg
-BT 1 0 0 1 548.8639 28.34646 Tm (1) Tj T* ET
-Q
-q
-1 0 0 1 54.18898 773.2047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 20 Tf 23 TL (Enoch Lawrence) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 759.2047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Cybersecurity Engineer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 747.2047 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12 TL /F1 8.8 Tf .333333 .333333 .333333 rg (Kaduna, Nigeria  ) Tj (\267) Tj (  ) Tj (cybertemzs@gmail.com) Tj (  ) Tj (\267) Tj (  +234 913 026 9405) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 735.2047 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12 TL /F1 8.8 Tf .333333 .333333 .333333 rg (Portfolio: ) Tj .121569 .372549 .658824 rg (officialtemzs.github.io) Tj .333333 .333333 .333333 rg (  ) Tj (\267) Tj (  GitHub: ) Tj .121569 .372549 .658824 rg (github.com/officialtemzs) Tj .333333 .333333 .333333 rg (  ) Tj (\267) Tj (  Write-ups: ) Tj .121569 .372549 .658824 rg (hackmd.io/@Officialtemzs) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 713.2047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Professional Summary) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 711.4047 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 486.8976 0 l S
-Q
-Q
-q
-1 0 0 1 54.18898 649.4047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 49 Tm /F1 9 Tf 11.6 TL (Cybersecurity engineer and backend developer with strong security fundamentals and hands-on experience on both sides) Tj T* (of security: hardening Linux servers, attacking them in isolated labs, and auditing application code before release. Builds) Tj T* (and tests in a personal lab, keeps evidence for every step, and turns findings into clear reports and developer-ready) Tj T* (tickets. Coordinates and leads teams, and brings an analytical background in forex, crypto and stock market analysis plus) Tj T* (two years of customer care, so explains technical risk in plain language.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 627.4047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Key Skills) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 625.6047 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 486.8976 0 l S
-Q
-Q
-q
-1 0 0 1 54.18898 598.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 598.4047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Security fundamentals:) Tj /F1 9 Tf ( threat modelling, defence in depth, least privilege, authentication and access control,) Tj T* (encryption, secure configuration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 575.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 575.2047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Linux server hardening:) Tj /F1 9 Tf ( Ubuntu Server, key-only SSH, account and update hygiene, AppArmor, service minimisation,) Tj T* (Nginx hardening) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 552.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 552.0047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Network security:) Tj /F1 9 Tf ( UFW host firewall design \(default deny, source-restricted rules, IPv4 and IPv6\), network isolation,) Tj T* (packet capture and traffic analysis) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 528.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 528.8047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Penetration testing:) Tj /F1 9 Tf ( reconnaissance, port and service scanning, exploitation, privilege escalation, password cracking,) Tj T* (remediation advice) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 517.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 517.2047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Security auditing:) Tj /F1 9 Tf ( Lynis and CIS benchmark reviews, risk triage \(fix, accept, investigate\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 494.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 494.0047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Application security:) Tj /F1 9 Tf ( secure code review, static analysis \(SAST\), secrets scanning across git history, dependency) Tj T* (vulnerability checks with reachability analysis, smart contract static analysis) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 470.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 470.8047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Backend development:) Tj /F1 9 Tf ( building and maintaining server-side applications and APIs with security designed in from the) Tj T* (start) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 459.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 459.2047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Languages:) Tj /F1 9 Tf ( Python, TypeScript, SQL \(PostgreSQL, MySQL\), Solidity for code review, Rust \(basic\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 436.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 436.0047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Reporting:) Tj /F1 9 Tf ( written findings with severity and priority, evidence handling with SHA-256 hashes, GitHub issue tickets for) Tj T* (developers) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 412.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 412.8047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Leadership:) Tj /F1 9 Tf ( coordinating and leading teams, assigning work, keeping people aligned and following tasks through to) Tj T* (delivery) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 389.6047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 389.6047 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Market analysis:) Tj /F1 9 Tf ( technical and fundamental analysis across forex, crypto and stock markets; whitepaper review,) Tj T* (tokenomics and investment valuation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 378.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 378.0047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf 0 0 0 rg (Ways of working:) Tj /F1 9 Tf ( scope sheets and rules of engagement, snapshot-based rollback, documented test windows) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 356.0047 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Projects) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 354.2047 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 486.8976 0 l S
-Q
-Q
-q
-1 0 0 1 54.18898 338.2047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf .121569 .227451 .372549 rg (Secure Server Capstone: harden, attack and defend an Ubuntu server ) Tj /F1 9.4 Tf .333333 .333333 .333333 rg (\267 Personal lab) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 302.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 26.8 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 302.4047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 25.8 Tm /F1 9 Tf 11.6 TL (Built an isolated VirtualBox lab \(internal network, no internet path\) with a Kali attacker VM, an Ubuntu Server target and) Tj T* (deliberately vulnerable VMs; proved isolation before testing and wrote a scope sheet with allowed and prohibited) Tj T* (actions.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 279.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 279.2047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Configured and hardened the server: key-only SSH \(ed25519 with passphrase\), root and password login disabled, SSH) Tj T* (limited to named users, full updates, unused services removed.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 256.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 256.0047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Built a UFW default-deny firewall that allows SSH only from the tester host and web traffic on port 80, with logging on) Tj T* (and IPv6 checked.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 232.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 232.8047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Confirmed AppArmor enforcement and hardened Nginx \(version hidden, security headers added, default content) Tj T* (removed\); re-tested everything after reboot.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 221.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 221.2047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL (Ran a Lynis audit \(baseline 61/100\) and triaged findings into fix, accept with a reason, or investigate.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 198.0047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 198.0047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Attacked the hardened server from Kali with Nmap and other tools, captured the traffic, and matched it to server logs by) Tj T* (source port, keeping every PCAP and log with SHA-256 hashes.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 186.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 186.4047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL (Patched every vulnerability found and tightened the firewall, re-testing until no exploitable weakness remained.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 174.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 174.8047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL (Wrote a full report covering the setup, attacks, findings and fixes.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 158.8047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf .121569 .227451 .372549 rg (Penetration test of Metasploitable 2 ) Tj /F1 9.4 Tf .333333 .333333 .333333 rg (\267 Personal lab) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 146.2047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 146.2047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL -0.106021 Tw (Ran a full test on an isolated host-only network: reconnaissance with Nmap and NSE, exploit research with Searchsploit.) Tj T* 0 Tw ET
-Q
-Q
-q
-1 0 0 1 54.18898 134.6047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 134.6047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.6 Tm /F1 9 Tf 11.6 TL (Gained root five separate ways \(vsftpd, UnrealIRCd, Samba, ingreslock, distcc\) with Metasploit and manual methods.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 111.4047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 111.4047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL -0.01761 Tw (Escalated a low-privilege shell to root through a misconfigured SUID binary and cracked password hashes with John the) Tj T* 0 Tw (Ripper.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 99.8047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3.6 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 99.8047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 11.6 TL /F1 9 Tf 0 0 0 rg (Wrote a full report with a fix for every finding and published it on HackMD \() Tj .121569 .372549 .658824 rg (hackmd.io/@Officialtemzs) Tj 0 0 0 rg (\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 83.8047 cm
-q
-BT 1 0 0 1 0 2.6 Tm 12 TL /F2 9.4 Tf .121569 .227451 .372549 rg (Security audit of a trading-bot platform ) Tj /F1 9.4 Tf .333333 .333333 .333333 rg (\267 Static review) Tj T* ET
-Q
-Q
-q
-1 0 0 1 54.18898 59.6047 cm
-BT /F1 7 Tf 8.4 TL ET
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 15.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.18898 59.6047 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14.2 Tm /F1 9 Tf 11.6 TL (Audited a NestJS / TypeScript monorepo with manual code review and Semgrep \(OWASP Top 10, JWT and React rule) Tj T* (sets\).) Tj T* ET
-Q
-Q
- 
-
-endstream
+GauHM?$G#4(4FN4303\a6c#.nhPZ$pG1rG0Uk*73\goGN(.!ps3KbB!rUkA-`l:SB*BGWD(C@OO,OP*-pQ9gP`D=g.L'c8\SDM!K;9u09P'TDAT_UVH5!QS>g"mV")rp40VsjW4e)0H151&'04pXWKrjY1gI[B1'[JVs?s$lU0fblt`mW.*eg[Su7Soi!4aVa=mbkA%oqOO=.hQH8dX79n5(UBi3cgM<t'C,Al-lDT\MNL+/-<LGZAj";&0H4JH,Rhd@0f"VT,/%\DUnK>OAgp_HDG>;4jeR747]gHU322gL7YIT4^#83H4*nW=iNV%b*[(2pi@tJKJOAq<2]D&cEUq'+h+?5SH8\c2VfFkBhX5LjFtp*t$P\YPe"9m7:G[;io1d5;Tb<ce7&ElP9[[+3'dYEU=\PNJp_F-EBgabKggC\!\,Q5M3kM2ubc'.dkgS.o]77e&BZg"W<$$,/h!"&_SH^'drfM3%)*AVRpG0ciHQs/,k?JZ.Q.5SoRh\^23J\`EH=YU4]`]<Q;7PWEXnDa-MP*s3%6"d"kss0IQGjf%?inY6lr-JpM4H%A4M2:cWs[:O88X%G-9V7pOn#Lj4;?*l*_I.j0\7geB[&A&1?Gn*EK!.E<Au]+778Z'=4fQaQ+&k%--[3=(5?)[2S_1B`YI.(^X(X5@+bH4]srMY=q]UXL9mZWo/9$>4/59n/a$7=Wl)sB\>[sfhL,pY'#P(+&p\6j`aa#7Q-8nZ_T>p(OPe3jd/+s0+8MW>@2F-VA%\k@\=Y2nh3XK\Gc^p>=h]]G?J5-Pr0QXp&K9OnVNKpdO#@`Uf.H`0"i_=2c>YHYqghu-%1MBW:+2=8Ek)mX@'S\4s7G&L$#dGuhR3XB3s3)82HH+%\G(n!-RFe_9+nBoNgcqb\H20WmpAXIJFU]h=>P20EjrZOD@d5.1!S>"3d8uMMlg#.R[)mf`MOELQ@eFH(j2*ZKCideH/at#M]Y'mPhLY:AtRD3cjLV`$q-[-C0:dXp'((X98,EW)[0Tj=MRNDRU*B2Y#2IUj9c*_Cau="rntkBf*i^(9P5MA;o$&i;*C%QTFVK.2arVa6Hkjm,$Q?J0&dba![EQ-%"o$(GO(gcQFipmn;8ecCnnbDYOI&G36cX.e32g%b6jY7C'Ec*4LsIO$0[t1A>!]BIo6GDaqB$VlHp]HC6&G-i/t6PCDfW.CXG/Z%9+rXX%47JZ2"0TLQWfYYWl'(Z<P&JFn]4\r5S"/>iP"]5X6\.(,_WJ6A)_Zf+c2Vd26'c28Jm?SX7/s2u0i[%Z38q5[a'"K.@aLRaNArEE'_JMcb_Ci!FqPif+`-JXqDW,\hjX-s6hF#@#?oi`q[I($0YBS/-&d0*+%;3N`pB9TJV1o4.uQN$Y&X*ZGl[Wa0,#InY`PTtf2.5=(1)\WM\]Cu(CsB%i(89VrSZNQ*:TB>R:AD"@b.+MVpkh-KuHg@$F<=uYedn648Ls3`SC1i$I5R-T#83O;$=!ZCO9jJdlI/"nb"RRZ'4"B5J5^j%bn/VS3KX]CZiLNfPrL..=R[L]VaZ0aokBaTT&-SV1Mm/-\A;j"cl1/`F(Hf`;A15E6slCH0I%Q4jJ-Gu;>*l(TqCK7<4ZSea0*\Z91:dBh,%9r3pN_;!IK85VJK5*&9*p)+1$j'q(\i(/elu[YQ$Z1jH$Q]2Bm+dpM(hRIbUPj/u)fB1dXAEE"Bi/gm#<^uV_A#,.KYD;ZV-rjt"S:'[X'7\GnZKCa9SKM[hJK[J[+JKoj)Pe.,SW:-kfSk;_XF_5Cui*=Mds[6Z]ItZ82&bp.;NZEK@/VB^j9EGedW[JE9%(S(QGmt6s/AdcXJR_e+SI8U'CJ:R'OM\6A9]D)H=*02Wj?.$%!4TSnu_8]Fqu@AHG5P0(]QAmZ'B%@Q,!X34B<+%2NI3YA\]._r2PPKdB?#aVK]q,nhbO;C^a)P9]S-QO\M>aA('j8G%NkAW$LU7It5GY\`7-+F(!unAV@B1q/!"8i7LD>BNnsEsGu^*E`N.%@e8-f]]&V=Q(L-%qf;VJSaWJ\a!1>PCri1)9RkW.<a^;-g&B;VHb"Dg^<Ks+$h5tGBV$6`r/\[(NB'+,^#.q8Ca@h*Y!l!'%?3ZF+[X#a7Xr,ikbVdY;g&f'[rmYE%FS*U$9E$:6^ku'=M3]UAN!Xp;c4I@fDcgk7rct-(:bZ_o'd`(\tF&_WOdE>.;#>oMs_8s0OlbCKZNpVb?BU"2+AGVtTNI(B"J\S^'Zm6c]+mYfrmBo$mWPi.gJIQM/DX/6<_6EmUlm8S;2:]^n^t;V-;%M$sOBi1@cpEmKjjXB@Y&_V]SY_F19ho]nR]rr)hs8#KL5WY29n3o?aAhjo4dd2>`tQ).?*rsBXFT`]4!\R?988_/D-[/Z6jY%I33[&3OsP`)s')j=o2D%E2MqFT<,4Nk(o<Q4L:qkL[04e2'K//>TNO882aefO&Qi0Bs^TmEaYCj6Q]%(OLJMbs?\/=2^e,#fbZn3$Po!Kt]YTkuEEY;[Xog3sXVj=EKY%s6V?^rUZq0j@Jsbuu=b$Fcf^djo->p3HB!6L?@Wp[hj)HN"K[?o.\-hLK[n5B]BF/05e*(Q\HnB6`$S1@K4ln,rqVq*/NS*uk~>endstream
 endobj
 xref
-0 19
+0 18
 0000000000 65535 f 
-0000000015 00000 n 
-0000000083 00000 n 
-0000000149 00000 n 
-0000000392 00000 n 
-0000000579 00000 n 
-0000000777 00000 n 
-0000000976 00000 n 
-0000001177 00000 n 
-0000001377 00000 n 
-0000013228 00000 n 
-0000013272 00000 n 
-0000013380 00000 n 
-0000013493 00000 n 
-0000013721 00000 n 
-0000013964 00000 n 
-0000014214 00000 n 
-0000016803 00000 n 
-0000017125 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000500 00000 n 
+0000000682 00000 n 
+0000000864 00000 n 
+0000001048 00000 n 
+0000001230 00000 n 
+0000001477 00000 n 
+0000001687 00000 n 
+0000001905 00000 n 
+0000002137 00000 n 
+0000002207 00000 n 
+0000002493 00000 n 
+0000002560 00000 n 
+0000006323 00000 n 
 trailer
 <<
-/Size 19
-/Root 1 0 R
-/Info 17 0 R
-/ID [ <2763b7347435aa8e2071e3ec1c183813> <2763b7347435aa8e2071e3ec1c183813> ]
+/ID 
+[<fe0fe7af4c2b32e0e037b843671eff89><fe0fe7af4c2b32e0e037b843671eff89>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 14 0 R
+/Root 13 0 R
+/Size 18
 >>
 startxref
-29298
+9030
 %%EOF
